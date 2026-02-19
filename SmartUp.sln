@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SmartUp.Api", "SmartUp.Api\SmartUp.Api.csproj", "{27005A20-CF24-4644-AFB2-563929A6F819}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SmartUp.Examples", "SmartUp.Examples\SmartUp.Examples.csproj", "{0EDED28B-CEA8-47FC-B551-76454E14561E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{27005A20-CF24-4644-AFB2-563929A6F819}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{27005A20-CF24-4644-AFB2-563929A6F819}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{27005A20-CF24-4644-AFB2-563929A6F819}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{27005A20-CF24-4644-AFB2-563929A6F819}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0EDED28B-CEA8-47FC-B551-76454E14561E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0EDED28B-CEA8-47FC-B551-76454E14561E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0EDED28B-CEA8-47FC-B551-76454E14561E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0EDED28B-CEA8-47FC-B551-76454E14561E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
